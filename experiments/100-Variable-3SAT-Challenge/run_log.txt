@@ -1,0 +1,171 @@
+challenge_100v_400c.cnf: 100 vars, 400 clauses; optimised build, 16 threads, memory limit 75 GB
+  [      30s] memory    5.0 GB (peak 5.0)
+  [      60s] memory    9.1 GB (peak 9.1)
+  [      90s] memory   12.8 GB (peak 12.8)
+  [     120s] memory   15.9 GB (peak 15.9)
+  [     150s] memory   19.0 GB (peak 19.0)
+  [     180s] memory   22.0 GB (peak 22.0)
+  [     210s] memory   24.2 GB (peak 24.2)
+  [     240s] memory   26.1 GB (peak 26.1)
+  [     270s] memory   27.9 GB (peak 27.9)
+  [     300s] memory   29.6 GB (peak 29.6)
+  [     330s] memory   31.3 GB (peak 31.3)
+  [     360s] memory   32.5 GB (peak 32.5)
+  [     390s] memory   33.9 GB (peak 33.9)
+  [     420s] memory   35.2 GB (peak 35.2)
+  [     450s] memory   36.4 GB (peak 36.4)
+  [     480s] memory   37.7 GB (peak 37.7)
+  [     510s] memory   39.0 GB (peak 39.0)
+  [     540s] memory   40.1 GB (peak 40.1)
+  [     570s] memory   41.3 GB (peak 41.3)
+  [     600s] memory   42.2 GB (peak 42.2)
+  [     630s] memory   43.0 GB (peak 43.0)
+  [     660s] memory   44.0 GB (peak 44.0)
+  [     690s] memory   44.9 GB (peak 44.9)
+  [     720s] memory   45.6 GB (peak 45.6)
+  [     750s] memory   46.3 GB (peak 46.3)
+  [     780s] memory   46.9 GB (peak 46.9)
+  [     810s] memory   47.4 GB (peak 47.4)
+  [     840s] memory   48.2 GB (peak 48.2)
+  [     870s] memory   48.8 GB (peak 48.8)
+  [     900s] memory   49.4 GB (peak 49.4)
+  [     930s] memory   50.0 GB (peak 50.0)
+  [     960s] memory   50.6 GB (peak 50.6)
+  [     990s] memory   51.1 GB (peak 51.1)
+  [    1020s] memory   51.5 GB (peak 51.5)
+  [    1050s] memory   52.0 GB (peak 52.0)
+  [    1080s] memory   52.4 GB (peak 52.4)
+  [    1110s] memory   52.8 GB (peak 52.8)
+  [    1140s] memory   53.2 GB (peak 53.2)
+  [    1170s] memory   53.6 GB (peak 53.6)
+  [    1200s] memory   53.9 GB (peak 53.9)
+  [    1230s] memory   54.2 GB (peak 54.2)
+  [    1260s] memory   54.5 GB (peak 54.5)
+  [    1290s] memory   54.7 GB (peak 54.7)
+  [    1320s] memory   54.9 GB (peak 54.9)
+  [    1350s] memory   55.1 GB (peak 55.1)
+  [    1380s] memory   55.3 GB (peak 55.3)
+  [    1410s] memory   55.5 GB (peak 55.5)
+  [    1440s] memory   55.6 GB (peak 55.6)
+  [    1470s] memory   55.8 GB (peak 55.8)
+  [    1500s] memory   55.9 GB (peak 55.9)
+  [    1530s] memory   56.0 GB (peak 56.0)
+  [    1560s] memory   56.1 GB (peak 56.1)
+  [    1590s] memory   56.2 GB (peak 56.2)
+  [    1620s] memory   56.1 GB (peak 56.2)
+{
+ "verdict": "SAT",
+ "witness": [
+  0,
+  0,
+  0,
+  1,
+  1,
+  0,
+  1,
+  1,
+  1,
+  0,
+  0,
+  1,
+  1,
+  1,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  0,
+  1,
+  1,
+  1,
+  1,
+  1,
+  0,
+  1,
+  0,
+  1,
+  0,
+  1,
+  1,
+  0,
+  0,
+  0,
+  1,
+  1,
+  1,
+  1,
+  0,
+  1,
+  0,
+  0,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  1,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  1,
+  1,
+  1,
+  0,
+  0,
+  1,
+  1,
+  0,
+  0,
+  1,
+  0,
+  1,
+  0,
+  1,
+  0,
+  1,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  1,
+  0,
+  1,
+  1
+ ],
+ "reason": "verified complete witness",
+ "degree": 4,
+ "probes": 147,
+ "closure_calls": 148,
+ "multiplications": 17675000,
+ "seconds": 1622.595416600001,
+ "backtracks": 0,
+ "seconds_total": 1626.2842839000514,
+ "cnf_check": true
+}
+written challenge_100v_400c_result.json
+exit 0
