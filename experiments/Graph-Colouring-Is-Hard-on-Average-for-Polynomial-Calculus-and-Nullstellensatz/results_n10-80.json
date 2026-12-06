@@ -1,0 +1,962 @@
+[
+ {
+  "model": "random 6-regular",
+  "n": 10,
+  "m": 30,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.0013058000477030873
+ },
+ {
+  "model": "random 6-regular",
+  "n": 10,
+  "m": 30,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.00036340008955448866
+ },
+ {
+  "model": "random 6-regular",
+  "n": 10,
+  "m": 30,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.0003200999926775694
+ },
+ {
+  "model": "random 6-regular",
+  "n": 10,
+  "m": 30,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.00040149991400539875
+ },
+ {
+  "model": "random 6-regular",
+  "n": 10,
+  "m": 30,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.00035340001340955496
+ },
+ {
+  "model": "random 6-regular",
+  "n": 12,
+  "m": 36,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.0019093999871984124
+ },
+ {
+  "model": "random 6-regular",
+  "n": 12,
+  "m": 36,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.0009037000127136707
+ },
+ {
+  "model": "random 6-regular",
+  "n": 12,
+  "m": 36,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.0009694000473245978
+ },
+ {
+  "model": "random 6-regular",
+  "n": 12,
+  "m": 36,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.0007693000370636582
+ },
+ {
+  "model": "random 6-regular",
+  "n": 12,
+  "m": 36,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.0010170999448746443
+ },
+ {
+  "model": "random 6-regular",
+  "n": 14,
+  "m": 42,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.0016685000155121088
+ },
+ {
+  "model": "random 6-regular",
+  "n": 14,
+  "m": 42,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.0013052000431343913
+ },
+ {
+  "model": "random 6-regular",
+  "n": 14,
+  "m": 42,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.0011156999971717596
+ },
+ {
+  "model": "random 6-regular",
+  "n": 14,
+  "m": 42,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.0013949000276625156
+ },
+ {
+  "model": "random 6-regular",
+  "n": 14,
+  "m": 42,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.0011451999889686704
+ },
+ {
+  "model": "random 6-regular",
+  "n": 16,
+  "m": 48,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.002917499979957938
+ },
+ {
+  "model": "random 6-regular",
+  "n": 16,
+  "m": 48,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.0013096999609842896
+ },
+ {
+  "model": "random 6-regular",
+  "n": 16,
+  "m": 48,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.0017134998925030231
+ },
+ {
+  "model": "random 6-regular",
+  "n": 16,
+  "m": 48,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.001777100027538836
+ },
+ {
+  "model": "random 6-regular",
+  "n": 16,
+  "m": 48,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.00222100003156811
+ },
+ {
+  "model": "random 6-regular",
+  "n": 20,
+  "m": 60,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.005169700016267598
+ },
+ {
+  "model": "random 6-regular",
+  "n": 20,
+  "m": 60,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.0048614999977871776
+ },
+ {
+  "model": "random 6-regular",
+  "n": 20,
+  "m": 60,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.0026427999837324023
+ },
+ {
+  "model": "random 6-regular",
+  "n": 20,
+  "m": 60,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.0034507999662309885
+ },
+ {
+  "model": "random 6-regular",
+  "n": 20,
+  "m": 60,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.003208999987691641
+ },
+ {
+  "model": "random 6-regular",
+  "n": 24,
+  "m": 72,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.01780729996971786
+ },
+ {
+  "model": "random 6-regular",
+  "n": 24,
+  "m": 72,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.00902869994752109
+ },
+ {
+  "model": "random 6-regular",
+  "n": 24,
+  "m": 72,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.006415799958631396
+ },
+ {
+  "model": "random 6-regular",
+  "n": 24,
+  "m": 72,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.008783399942331016
+ },
+ {
+  "model": "random 6-regular",
+  "n": 24,
+  "m": 72,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.008487600018270314
+ },
+ {
+  "model": "random 6-regular",
+  "n": 30,
+  "m": 90,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.02270119998138398
+ },
+ {
+  "model": "random 6-regular",
+  "n": 30,
+  "m": 90,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.027231000014580786
+ },
+ {
+  "model": "random 6-regular",
+  "n": 30,
+  "m": 90,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.028905099956318736
+ },
+ {
+  "model": "random 6-regular",
+  "n": 30,
+  "m": 90,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.028481400106102228
+ },
+ {
+  "model": "random 6-regular",
+  "n": 30,
+  "m": 90,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.023256300017237663
+ },
+ {
+  "model": "random 6-regular",
+  "n": 36,
+  "m": 108,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.06894379993900657
+ },
+ {
+  "model": "random 6-regular",
+  "n": 36,
+  "m": 108,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.05986909999046475
+ },
+ {
+  "model": "random 6-regular",
+  "n": 36,
+  "m": 108,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.04671820008661598
+ },
+ {
+  "model": "random 6-regular",
+  "n": 36,
+  "m": 108,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.0420169000281021
+ },
+ {
+  "model": "random 6-regular",
+  "n": 36,
+  "m": 108,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.04378599999472499
+ },
+ {
+  "model": "random 6-regular",
+  "n": 42,
+  "m": 126,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.11678420007228851
+ },
+ {
+  "model": "random 6-regular",
+  "n": 42,
+  "m": 126,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.06197969999630004
+ },
+ {
+  "model": "random 6-regular",
+  "n": 42,
+  "m": 126,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.048073999932967126
+ },
+ {
+  "model": "random 6-regular",
+  "n": 42,
+  "m": 126,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.06337440002243966
+ },
+ {
+  "model": "random 6-regular",
+  "n": 42,
+  "m": 126,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.11743609991390258
+ },
+ {
+  "model": "random 6-regular",
+  "n": 50,
+  "m": 150,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.33738469996023923
+ },
+ {
+  "model": "random 6-regular",
+  "n": 50,
+  "m": 150,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.1070550000295043
+ },
+ {
+  "model": "random 6-regular",
+  "n": 50,
+  "m": 150,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.25948399992194027
+ },
+ {
+  "model": "random 6-regular",
+  "n": 50,
+  "m": 150,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.3077826000517234
+ },
+ {
+  "model": "random 6-regular",
+  "n": 50,
+  "m": 150,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.15571209997870028
+ },
+ {
+  "model": "random 6-regular",
+  "n": 60,
+  "m": 180,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 1.2320259000407532
+ },
+ {
+  "model": "random 6-regular",
+  "n": 60,
+  "m": 180,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.9876823999220505
+ },
+ {
+  "model": "random 6-regular",
+  "n": 60,
+  "m": 180,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 1.0527162000071257
+ },
+ {
+  "model": "random 6-regular",
+  "n": 60,
+  "m": 180,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 2.1396041000261903
+ },
+ {
+  "model": "random 6-regular",
+  "n": 60,
+  "m": 180,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.5491565000265837
+ },
+ {
+  "model": "random 6-regular",
+  "n": 70,
+  "m": 210,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.639476599986665
+ },
+ {
+  "model": "random 6-regular",
+  "n": 70,
+  "m": 210,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 14.00472800002899
+ },
+ {
+  "model": "random 6-regular",
+  "n": 70,
+  "m": 210,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 3.859491999959573
+ },
+ {
+  "model": "random 6-regular",
+  "n": 70,
+  "m": 210,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 3.3746176999993622
+ },
+ {
+  "model": "random 6-regular",
+  "n": 70,
+  "m": 210,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.6616782000055537
+ },
+ {
+  "model": "random 6-regular",
+  "n": 80,
+  "m": 240,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 4.401756300008856
+ },
+ {
+  "model": "random 6-regular",
+  "n": 80,
+  "m": 240,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 4.576304999995045
+ },
+ {
+  "model": "random 6-regular",
+  "n": 80,
+  "m": 240,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 76.68835439998657
+ },
+ {
+  "model": "random 6-regular",
+  "n": 80,
+  "m": 240,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 22.006624400033616
+ },
+ {
+  "model": "random 6-regular",
+  "n": 80,
+  "m": 240,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 27.361747700022534
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 12,
+  "m": 26,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.0010899999178946018
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 12,
+  "m": 36,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.0007980999071151018
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 12,
+  "m": 28,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.0007594999624416232
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 12,
+  "m": 34,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.0008315000450238585
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 12,
+  "m": 32,
+  "seed": 5,
+  "verdict": "UNSAT",
+  "seconds": 0.0008937999373301864
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 16,
+  "m": 44,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.0019314999226480722
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 16,
+  "m": 37,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.0014859000220894814
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 16,
+  "m": 53,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.0016829000087454915
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 16,
+  "m": 51,
+  "seed": 5,
+  "verdict": "UNSAT",
+  "seconds": 0.0013198999222368002
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 16,
+  "m": 42,
+  "seed": 6,
+  "verdict": "UNSAT",
+  "seconds": 0.0013541000662371516
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 20,
+  "m": 51,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.002698899945244193
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 20,
+  "m": 58,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.0020669000223279
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 20,
+  "m": 59,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.002504899981431663
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 20,
+  "m": 67,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.002025799942202866
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 20,
+  "m": 51,
+  "seed": 5,
+  "verdict": "UNSAT",
+  "seconds": 0.0035282999742776155
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 24,
+  "m": 59,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.004076799959875643
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 24,
+  "m": 76,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.0037547999527305365
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 24,
+  "m": 73,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.006778300041332841
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 24,
+  "m": 61,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.007569899898953736
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 24,
+  "m": 80,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.0038253000238910317
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 30,
+  "m": 84,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.008992500021122396
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 30,
+  "m": 86,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.014851900050416589
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 30,
+  "m": 84,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.008543000090867281
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 30,
+  "m": 82,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.011754399980418384
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 30,
+  "m": 91,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.015913099981844425
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 36,
+  "m": 110,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.025037899962626398
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 36,
+  "m": 94,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.04871510004159063
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 36,
+  "m": 103,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.026362000033259392
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 36,
+  "m": 98,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.04180350003298372
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 36,
+  "m": 109,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.017339700018055737
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 42,
+  "m": 132,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.08350229996722192
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 42,
+  "m": 121,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.049406199948862195
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 42,
+  "m": 118,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.08270779997110367
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 42,
+  "m": 123,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.0630654999986291
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 42,
+  "m": 126,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.04475590004585683
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 50,
+  "m": 168,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.135632999939844
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 50,
+  "m": 147,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.0843913999851793
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 50,
+  "m": 139,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.08222069998737425
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 50,
+  "m": 146,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.16185050003696233
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 50,
+  "m": 147,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.06443409994244576
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 60,
+  "m": 192,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.17291890003252774
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 60,
+  "m": 173,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.14107949996832758
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 60,
+  "m": 163,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.47986689989920706
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 60,
+  "m": 178,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.27213339996524155
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 60,
+  "m": 166,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.16443580004852265
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 70,
+  "m": 232,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 0.1967006999766454
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 70,
+  "m": 203,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.3000721000134945
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 70,
+  "m": 189,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.42535479995422065
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 70,
+  "m": 192,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 0.5647767999907956
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 70,
+  "m": 197,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.4935764000983909
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 80,
+  "m": 254,
+  "seed": 0,
+  "verdict": "UNSAT",
+  "seconds": 1.1691835999954492
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 80,
+  "m": 256,
+  "seed": 1,
+  "verdict": "UNSAT",
+  "seconds": 0.6325646999757737
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 80,
+  "m": 213,
+  "seed": 2,
+  "verdict": "UNSAT",
+  "seconds": 0.5665011000819504
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 80,
+  "m": 213,
+  "seed": 3,
+  "verdict": "UNSAT",
+  "seconds": 1.3740356999915093
+ },
+ {
+  "model": "Erdos-Renyi, avg degree 6",
+  "n": 80,
+  "m": 242,
+  "seed": 4,
+  "verdict": "UNSAT",
+  "seconds": 0.7912336000008509
+ }
+]

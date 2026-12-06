@@ -1,0 +1,110 @@
+[
+ {
+  "model": "regular",
+  "d": 6,
+  "n": 90,
+  "m": 270,
+  "seed": 0,
+  "three_colourable": false,
+  "verdict": "UNSAT",
+  "reason": "unconditioned constant refutation",
+  "seconds": 362.52,
+  "solver": "faster build of the same solver"
+ },
+ {
+  "model": "regular",
+  "d": 6,
+  "n": 90,
+  "m": 270,
+  "seed": 1,
+  "three_colourable": false,
+  "verdict": "UNSAT",
+  "reason": "unconditioned constant refutation",
+  "seconds": 40.21,
+  "solver": "faster build of the same solver"
+ },
+ {
+  "model": "regular",
+  "d": 6,
+  "n": 90,
+  "m": 270,
+  "seed": 2,
+  "three_colourable": false,
+  "verdict": "UNSAT",
+  "reason": "unconditioned constant refutation",
+  "seconds": 19.6,
+  "solver": "faster build of the same solver"
+ },
+ {
+  "model": "regular",
+  "d": 6,
+  "n": 100,
+  "m": 300,
+  "seed": 0,
+  "three_colourable": false,
+  "verdict": "UNSAT",
+  "reason": "unconditioned constant refutation",
+  "seconds": 2760.24,
+  "solver": "faster build of the same solver"
+ },
+ {
+  "model": "regular",
+  "d": 6,
+  "n": 100,
+  "m": 300,
+  "seed": 1,
+  "three_colourable": false,
+  "verdict": "UNSAT",
+  "reason": "unconditioned constant refutation",
+  "seconds": 352.06,
+  "solver": "faster build of the same solver"
+ },
+ {
+  "model": "regular",
+  "d": 6,
+  "n": 100,
+  "m": 300,
+  "seed": 2,
+  "three_colourable": false,
+  "verdict": "UNSAT",
+  "reason": "unconditioned constant refutation",
+  "seconds": 461.42,
+  "solver": "faster build of the same solver"
+ },
+ {
+  "model": "regular",
+  "d": 6,
+  "n": 110,
+  "m": 330,
+  "seed": 0,
+  "three_colourable": false,
+  "verdict": "UNSAT",
+  "reason": "unconditioned constant refutation",
+  "seconds": 1869.57,
+  "solver": "faster build of the same solver"
+ },
+ {
+  "model": "regular",
+  "d": 6,
+  "n": 110,
+  "m": 330,
+  "seed": 1,
+  "three_colourable": false,
+  "verdict": "UNSAT",
+  "reason": "unconditioned constant refutation",
+  "seconds": 1336.81,
+  "solver": "faster build of the same solver"
+ },
+ {
+  "model": "regular",
+  "d": 6,
+  "n": 110,
+  "m": 330,
+  "seed": 2,
+  "three_colourable": false,
+  "verdict": "UNSAT",
+  "reason": "unconditioned constant refutation",
+  "seconds": 1.28,
+  "solver": "faster build of the same solver"
+ }
+]

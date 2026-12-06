@@ -1,0 +1,10 @@
+solver: faster build of the same solver; model regular, d = 6
+n=90 seed=0 m=270: UNSAT (362.5s)
+n=90 seed=1 m=270: UNSAT (40.2s)
+n=90 seed=2 m=270: UNSAT (19.6s)
+n=100 seed=0 m=300: UNSAT (2760.2s)
+n=100 seed=1 m=300: UNSAT (352.1s)
+n=100 seed=2 m=300: UNSAT (461.4s)
+n=110 seed=0 m=330: UNSAT (1869.6s)
+n=110 seed=1 m=330: UNSAT (1336.8s)
+n=110 seed=2 m=330: UNSAT (1.3s)
