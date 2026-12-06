@@ -1,0 +1,4698 @@
+[
+  {
+    "family": "random triples",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        3,
+        5,
+        6
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 254,
+    "multiplications": 347,
+    "seconds": 0.007626206999702845
+  },
+  {
+    "index": 1,
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        3,
+        4,
+        7
+      ],
+      [
+        3,
+        5,
+        9
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        4,
+        5,
+        9
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        7,
+        9,
+        11
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 1820232723,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 15,
+    "closure_calls": 16,
+    "multiplications": 3872,
+    "seconds": 0.020772388000295905,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "random triples",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        5,
+        7
+      ],
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        3,
+        7,
+        8
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        5,
+        6,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 329,
+    "multiplications": 357,
+    "seconds": 0.01230468199992174
+  },
+  {
+    "family": "random triples",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        11
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        11
+      ],
+      [
+        1,
+        6,
+        8
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        4,
+        7,
+        11
+      ],
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        7,
+        9,
+        10
+      ],
+      [
+        8,
+        9,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 231,
+    "multiplications": 178,
+    "seconds": 0.01453005299981669
+  },
+  {
+    "index": 4,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        4,
+        6,
+        7
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 1448358120,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 17,
+    "closure_calls": 18,
+    "multiplications": 9310,
+    "seconds": 0.05156479200013564,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "random triples",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        10
+      ],
+      [
+        2,
+        6,
+        11
+      ],
+      [
+        2,
+        8,
+        11
+      ],
+      [
+        3,
+        4,
+        7
+      ],
+      [
+        3,
+        5,
+        9
+      ],
+      [
+        5,
+        8,
+        9
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 137,
+    "multiplications": 104,
+    "seconds": 0.005915243000345072
+  },
+  {
+    "index": 6,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        3,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 829858177,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 14,
+    "closure_calls": 15,
+    "multiplications": 3872,
+    "seconds": 0.01724386499972752,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "random triples",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        3,
+        9
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        2,
+        8,
+        10
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        10
+      ],
+      [
+        6,
+        7,
+        11
+      ],
+      [
+        6,
+        8,
+        11
+      ],
+      [
+        7,
+        8,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 312,
+    "multiplications": 337,
+    "seconds": 0.012662061999890284
+  },
+  {
+    "index": 8,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 3686861004,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 16,
+    "closure_calls": 17,
+    "multiplications": 7098,
+    "seconds": 0.03611217899970143,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "random triples",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        11
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        3,
+        11
+      ],
+      [
+        0,
+        4,
+        10
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        0,
+        8,
+        11
+      ],
+      [
+        1,
+        4,
+        9
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        3,
+        5,
+        11
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        4,
+        8,
+        10
+      ],
+      [
+        5,
+        8,
+        10
+      ],
+      [
+        5,
+        9,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 478,
+    "multiplications": 536,
+    "seconds": 0.019527209999978368
+  },
+  {
+    "index": 10,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        5,
+        7
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        4,
+        7
+      ],
+      [
+        2,
+        6,
+        7
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        4,
+        5,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 3514114134,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 13,
+    "closure_calls": 14,
+    "multiplications": 2750,
+    "seconds": 0.014603502000227309,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "index": 11,
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        10
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        1,
+        5,
+        9
+      ],
+      [
+        2,
+        9,
+        11
+      ],
+      [
+        3,
+        7,
+        10
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        5,
+        8,
+        10
+      ],
+      [
+        5,
+        8,
+        11
+      ],
+      [
+        7,
+        8,
+        10
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 1744521527,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 15,
+    "closure_calls": 16,
+    "multiplications": 3872,
+    "seconds": 0.016945473999840033,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "index": 12,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        5,
+        7
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        5,
+        7,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 614093047,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 15,
+    "closure_calls": 16,
+    "multiplications": 5304,
+    "seconds": 0.02382881899984568,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "index": 13,
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        1,
+        3,
+        11
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        1,
+        5,
+        9
+      ],
+      [
+        1,
+        9,
+        10
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        2,
+        8,
+        10
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        6,
+        10
+      ],
+      [
+        3,
+        8,
+        9
+      ],
+      [
+        4,
+        9,
+        10
+      ],
+      [
+        5,
+        7,
+        8
+      ],
+      [
+        6,
+        7,
+        10
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 1648006051,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 17,
+    "closure_calls": 18,
+    "multiplications": 7098,
+    "seconds": 0.03413607899983617,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "index": 14,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        3,
+        8
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        6,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 848375246,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 17,
+    "closure_calls": 18,
+    "multiplications": 9310,
+    "seconds": 0.09613200900002994,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "index": 15,
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        4,
+        6
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        4,
+        10
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        3,
+        7,
+        9
+      ],
+      [
+        3,
+        8,
+        11
+      ],
+      [
+        4,
+        7,
+        10
+      ],
+      [
+        5,
+        8,
+        11
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 3486648128,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 14,
+    "closure_calls": 15,
+    "multiplications": 2750,
+    "seconds": 0.012108947999877273,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "index": 16,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        4,
+        7,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 2497701494,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 14,
+    "closure_calls": 15,
+    "multiplications": 3872,
+    "seconds": 0.017288602000007813,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "index": 17,
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        0,
+        7,
+        10
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        6,
+        10
+      ],
+      [
+        3,
+        4,
+        9
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        3,
+        6,
+        9
+      ],
+      [
+        4,
+        6,
+        9
+      ],
+      [
+        4,
+        7,
+        8
+      ],
+      [
+        6,
+        7,
+        10
+      ],
+      [
+        8,
+        9,
+        11
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 1950296700,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 16,
+    "closure_calls": 17,
+    "multiplications": 5304,
+    "seconds": 0.0239023289996112,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "index": 18,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        3,
+        4,
+        7
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        4,
+        6,
+        7
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 2330896450,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 16,
+    "closure_calls": 17,
+    "multiplications": 7098,
+    "seconds": 0.03198042699978032,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "index": 19,
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        5,
+        9
+      ],
+      [
+        1,
+        7,
+        10
+      ],
+      [
+        1,
+        7,
+        11
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        7,
+        8
+      ],
+      [
+        3,
+        6,
+        9
+      ],
+      [
+        3,
+        9,
+        10
+      ],
+      [
+        4,
+        5,
+        11
+      ],
+      [
+        4,
+        7,
+        8
+      ],
+      [
+        5,
+        9,
+        11
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 3191932616,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 18,
+    "closure_calls": 19,
+    "multiplications": 9310,
+    "seconds": 0.04759976100012864,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "parity obstruction",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        3,
+        6,
+        8
+      ],
+      [
+        3,
+        7,
+        8
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        5,
+        6,
+        7
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 142,
+    "multiplications": 105,
+    "seconds": 0.006375679000029777
+  },
+  {
+    "family": "parity obstruction",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        4,
+        11
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        3,
+        9
+      ],
+      [
+        5,
+        6,
+        11
+      ],
+      [
+        5,
+        7,
+        11
+      ],
+      [
+        5,
+        8,
+        9
+      ],
+      [
+        5,
+        8,
+        11
+      ],
+      [
+        6,
+        7,
+        10
+      ],
+      [
+        6,
+        9,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 51,
+    "multiplications": 0,
+    "seconds": 0.007803565000358503
+  },
+  {
+    "family": "parity obstruction",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        5
+      ],
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        3,
+        7,
+        8
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        5,
+        7,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 202,
+    "multiplications": 150,
+    "seconds": 0.010863776999940455
+  },
+  {
+    "family": "parity obstruction",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        9
+      ],
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        1,
+        4,
+        10
+      ],
+      [
+        5,
+        6,
+        8
+      ],
+      [
+        5,
+        8,
+        9
+      ],
+      [
+        6,
+        9,
+        10
+      ],
+      [
+        7,
+        8,
+        9
+      ],
+      [
+        7,
+        9,
+        10
+      ],
+      [
+        7,
+        9,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 77,
+    "multiplications": 0,
+    "seconds": 0.013938430000052904
+  },
+  {
+    "family": "parity obstruction",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        5,
+        6,
+        7
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 274,
+    "multiplications": 202,
+    "seconds": 0.018753140999706375
+  },
+  {
+    "family": "parity obstruction",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        10
+      ],
+      [
+        1,
+        2,
+        9
+      ],
+      [
+        2,
+        3,
+        11
+      ],
+      [
+        2,
+        4,
+        11
+      ],
+      [
+        3,
+        4,
+        9
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        11
+      ],
+      [
+        5,
+        7,
+        9
+      ],
+      [
+        6,
+        7,
+        11
+      ],
+      [
+        8,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 45,
+    "multiplications": 0,
+    "seconds": 0.005484472999796708
+  },
+  {
+    "family": "parity obstruction",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        7
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        4,
+        8
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        4,
+        5,
+        7
+      ],
+      [
+        4,
+        6,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 168,
+    "multiplications": 127,
+    "seconds": 0.007916926999769203
+  },
+  {
+    "family": "parity obstruction",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        0,
+        2,
+        11
+      ],
+      [
+        0,
+        3,
+        9
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        4,
+        11
+      ],
+      [
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        4,
+        10
+      ],
+      [
+        5,
+        9,
+        10
+      ],
+      [
+        6,
+        8,
+        10
+      ],
+      [
+        6,
+        9,
+        10
+      ],
+      [
+        8,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 63,
+    "multiplications": 0,
+    "seconds": 0.010589622000225063
+  },
+  {
+    "family": "parity obstruction",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        4
+      ],
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        4,
+        5,
+        8
+      ],
+      [
+        4,
+        6,
+        7
+      ],
+      [
+        4,
+        7,
+        8
+      ],
+      [
+        5,
+        7,
+        8
+      ],
+      [
+        6,
+        7,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 233,
+    "multiplications": 174,
+    "seconds": 0.01505004899991036
+  },
+  {
+    "family": "parity obstruction",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        0,
+        1,
+        11
+      ],
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        3,
+        11
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        1,
+        3,
+        11
+      ],
+      [
+        2,
+        3,
+        10
+      ],
+      [
+        3,
+        4,
+        9
+      ],
+      [
+        3,
+        4,
+        11
+      ],
+      [
+        5,
+        7,
+        10
+      ],
+      [
+        6,
+        8,
+        11
+      ],
+      [
+        6,
+        9,
+        10
+      ],
+      [
+        8,
+        9,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 414,
+    "multiplications": 424,
+    "seconds": 0.019260336999650463
+  },
+  {
+    "family": "bottleneck",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        3
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        4,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 275,
+    "multiplications": 362,
+    "seconds": 0.006371591999595694
+  },
+  {
+    "family": "bottleneck",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        3,
+        8
+      ],
+      [
+        0,
+        3,
+        10
+      ],
+      [
+        0,
+        3,
+        11
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        3,
+        11
+      ],
+      [
+        1,
+        4,
+        10
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        6,
+        9
+      ],
+      [
+        2,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 55,
+    "multiplications": 0,
+    "seconds": 0.007716102999893337
+  },
+  {
+    "family": "bottleneck",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        1,
+        2,
+        7
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        4,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 67,
+    "multiplications": 0,
+    "seconds": 0.010858448999897519
+  },
+  {
+    "family": "bottleneck",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        5,
+        9
+      ],
+      [
+        0,
+        9,
+        11
+      ],
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        1,
+        6,
+        10
+      ],
+      [
+        1,
+        6,
+        11
+      ],
+      [
+        1,
+        7,
+        11
+      ],
+      [
+        1,
+        9,
+        10
+      ],
+      [
+        2,
+        4,
+        7
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        2,
+        6,
+        10
+      ],
+      [
+        2,
+        7,
+        9
+      ],
+      [
+        2,
+        8,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 70,
+    "multiplications": 0,
+    "seconds": 0.01420432199984134
+  },
+  {
+    "family": "bottleneck",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        4
+      ],
+      [
+        1,
+        4,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 666,
+    "multiplications": 1337,
+    "seconds": 0.021813193000070896
+  },
+  {
+    "family": "bottleneck",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        10
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        0,
+        7,
+        11
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        3,
+        11
+      ],
+      [
+        1,
+        10,
+        11
+      ],
+      [
+        2,
+        3,
+        10
+      ],
+      [
+        2,
+        4,
+        7
+      ],
+      [
+        2,
+        6,
+        11
+      ],
+      [
+        2,
+        8,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 50,
+    "multiplications": 0,
+    "seconds": 0.005868452999948204
+  },
+  {
+    "family": "bottleneck",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        1,
+        7,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 353,
+    "multiplications": 460,
+    "seconds": 0.008984669000255963
+  },
+  {
+    "family": "bottleneck",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        3,
+        11
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        0,
+        7,
+        10
+      ],
+      [
+        0,
+        10,
+        11
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        3,
+        10
+      ],
+      [
+        1,
+        5,
+        10
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        1,
+        7,
+        10
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        8,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 71,
+    "multiplications": 0,
+    "seconds": 0.010803335000218794
+  },
+  {
+    "family": "bottleneck",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        0,
+        4,
+        5
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        5,
+        7
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        1,
+        6,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 544,
+    "multiplications": 735,
+    "seconds": 0.016344272999958775
+  },
+  {
+    "family": "bottleneck",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        0,
+        3,
+        8
+      ],
+      [
+        0,
+        3,
+        9
+      ],
+      [
+        0,
+        5,
+        11
+      ],
+      [
+        0,
+        6,
+        9
+      ],
+      [
+        0,
+        7,
+        11
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        1,
+        3,
+        10
+      ],
+      [
+        1,
+        7,
+        11
+      ],
+      [
+        2,
+        3,
+        9
+      ],
+      [
+        2,
+        3,
+        10
+      ],
+      [
+        2,
+        4,
+        11
+      ],
+      [
+        2,
+        5,
+        11
+      ],
+      [
+        2,
+        7,
+        9
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 620,
+    "multiplications": 872,
+    "seconds": 0.02121489899991502
+  },
+  {
+    "index": 40,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        4,
+        6
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        2,
+        4,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 870225513,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 13,
+    "closure_calls": 14,
+    "multiplications": 2750,
+    "seconds": 0.013792719000321085,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "tripartite matching",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        0,
+        7,
+        9
+      ],
+      [
+        1,
+        4,
+        11
+      ],
+      [
+        1,
+        5,
+        10
+      ],
+      [
+        1,
+        6,
+        9
+      ],
+      [
+        2,
+        6,
+        9
+      ],
+      [
+        2,
+        7,
+        9
+      ],
+      [
+        2,
+        7,
+        10
+      ],
+      [
+        2,
+        7,
+        11
+      ],
+      [
+        3,
+        5,
+        9
+      ],
+      [
+        3,
+        7,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 264,
+    "multiplications": 267,
+    "seconds": 0.008431803999883414
+  },
+  {
+    "index": 42,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        1,
+        4,
+        6
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        1,
+        5,
+        7
+      ],
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        2,
+        4,
+        7
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        2,
+        5,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 3485200386,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 15,
+    "closure_calls": 16,
+    "multiplications": 5304,
+    "seconds": 0.023600514999998268,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "tripartite matching",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        4,
+        10
+      ],
+      [
+        0,
+        5,
+        10
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        4,
+        9
+      ],
+      [
+        1,
+        7,
+        9
+      ],
+      [
+        2,
+        4,
+        9
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        2,
+        5,
+        9
+      ],
+      [
+        3,
+        5,
+        9
+      ],
+      [
+        3,
+        6,
+        10
+      ],
+      [
+        3,
+        7,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 69,
+    "multiplications": 0,
+    "seconds": 0.01475319099972694
+  },
+  {
+    "index": 44,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        0,
+        3,
+        8
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        1,
+        4,
+        6
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        4,
+        7
+      ],
+      [
+        2,
+        5,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 4208177736,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 17,
+    "closure_calls": 18,
+    "multiplications": 9310,
+    "seconds": 0.04551355400008106,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "tripartite matching",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        0,
+        6,
+        9
+      ],
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        2,
+        5,
+        10
+      ],
+      [
+        2,
+        6,
+        9
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        3,
+        5,
+        9
+      ],
+      [
+        3,
+        5,
+        11
+      ],
+      [
+        3,
+        6,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 51,
+    "multiplications": 0,
+    "seconds": 0.0056336980001105985
+  },
+  {
+    "family": "tripartite matching",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        0,
+        3,
+        7
+      ],
+      [
+        0,
+        3,
+        8
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        1,
+        3,
+        8
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        5,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 247,
+    "multiplications": 245,
+    "seconds": 0.00811817100020562
+  },
+  {
+    "family": "tripartite matching",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        11
+      ],
+      [
+        0,
+        5,
+        9
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        0,
+        6,
+        11
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        5,
+        10
+      ],
+      [
+        1,
+        6,
+        8
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        2,
+        4,
+        11
+      ],
+      [
+        2,
+        5,
+        11
+      ],
+      [
+        3,
+        4,
+        10
+      ],
+      [
+        3,
+        5,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 63,
+    "multiplications": 0,
+    "seconds": 0.010479325999767752
+  },
+  {
+    "index": 48,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        0,
+        3,
+        8
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        1,
+        3,
+        6
+      ],
+      [
+        1,
+        3,
+        7
+      ],
+      [
+        1,
+        5,
+        6
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        2,
+        5,
+        6
+      ],
+      [
+        2,
+        5,
+        7
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 610435377,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 16,
+    "closure_calls": 17,
+    "multiplications": 7098,
+    "seconds": 0.03344470599995475,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "tripartite matching",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        4,
+        10
+      ],
+      [
+        0,
+        4,
+        11
+      ],
+      [
+        0,
+        5,
+        9
+      ],
+      [
+        1,
+        5,
+        10
+      ],
+      [
+        1,
+        5,
+        11
+      ],
+      [
+        1,
+        7,
+        8
+      ],
+      [
+        1,
+        7,
+        9
+      ],
+      [
+        1,
+        7,
+        11
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        2,
+        6,
+        9
+      ],
+      [
+        2,
+        6,
+        10
+      ],
+      [
+        2,
+        7,
+        10
+      ],
+      [
+        3,
+        4,
+        9
+      ],
+      [
+        3,
+        4,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 506,
+    "multiplications": 542,
+    "seconds": 0.019670426000175212
+  },
+  {
+    "family": "linear hypergraph",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        6,
+        8
+      ],
+      [
+        4,
+        7,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 122,
+    "multiplications": 87,
+    "seconds": 0.004138530000091123
+  },
+  {
+    "family": "linear hypergraph",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        9
+      ],
+      [
+        0,
+        6,
+        8
+      ],
+      [
+        0,
+        7,
+        11
+      ],
+      [
+        1,
+        4,
+        10
+      ],
+      [
+        1,
+        5,
+        8
+      ],
+      [
+        2,
+        3,
+        10
+      ],
+      [
+        2,
+        4,
+        6
+      ],
+      [
+        2,
+        8,
+        9
+      ],
+      [
+        3,
+        6,
+        11
+      ],
+      [
+        4,
+        5,
+        9
+      ],
+      [
+        5,
+        6,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 227,
+    "multiplications": 213,
+    "seconds": 0.008558515000004263
+  },
+  {
+    "family": "linear hypergraph",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        2,
+        6
+      ],
+      [
+        0,
+        4,
+        8
+      ],
+      [
+        0,
+        5,
+        7
+      ],
+      [
+        1,
+        2,
+        8
+      ],
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        3,
+        4,
+        7
+      ],
+      [
+        5,
+        6,
+        8
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 121,
+    "multiplications": 88,
+    "seconds": 0.004052729999784788
+  },
+  {
+    "family": "linear hypergraph",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        6,
+        7
+      ],
+      [
+        0,
+        10,
+        11
+      ],
+      [
+        1,
+        6,
+        10
+      ],
+      [
+        1,
+        9,
+        11
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        6,
+        9
+      ],
+      [
+        2,
+        8,
+        10
+      ],
+      [
+        3,
+        7,
+        8
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        4,
+        8,
+        11
+      ],
+      [
+        5,
+        7,
+        11
+      ],
+      [
+        7,
+        9,
+        10
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 269,
+    "multiplications": 223,
+    "seconds": 0.01468065100016247
+  },
+  {
+    "index": 54,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        1,
+        3,
+        4
+      ],
+      [
+        1,
+        5,
+        7
+      ],
+      [
+        1,
+        6,
+        8
+      ],
+      [
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        6,
+        7
+      ],
+      [
+        3,
+        5,
+        6
+      ],
+      [
+        3,
+        7,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 3772190491,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 13,
+    "closure_calls": 14,
+    "multiplications": 2750,
+    "seconds": 0.011736885999653168,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "linear hypergraph",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        6,
+        9
+      ],
+      [
+        1,
+        7,
+        11
+      ],
+      [
+        2,
+        3,
+        8
+      ],
+      [
+        2,
+        4,
+        9
+      ],
+      [
+        3,
+        9,
+        11
+      ],
+      [
+        4,
+        6,
+        8
+      ],
+      [
+        4,
+        7,
+        10
+      ],
+      [
+        5,
+        6,
+        7
+      ],
+      [
+        7,
+        8,
+        9
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 140,
+    "multiplications": 102,
+    "seconds": 0.00606013200012967
+  },
+  {
+    "index": 56,
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        7
+      ],
+      [
+        0,
+        4,
+        6
+      ],
+      [
+        1,
+        2,
+        6
+      ],
+      [
+        1,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        4
+      ],
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        3,
+        5,
+        7
+      ],
+      [
+        3,
+        6,
+        8
+      ],
+      [
+        4,
+        7,
+        8
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 1087703571,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 13,
+    "closure_calls": 14,
+    "multiplications": 2750,
+    "seconds": 0.012029917999825557,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  },
+  {
+    "family": "linear hypergraph",
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        3,
+        9
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        0,
+        5,
+        6
+      ],
+      [
+        1,
+        2,
+        11
+      ],
+      [
+        1,
+        8,
+        9
+      ],
+      [
+        2,
+        3,
+        5
+      ],
+      [
+        2,
+        7,
+        8
+      ],
+      [
+        4,
+        8,
+        11
+      ],
+      [
+        5,
+        7,
+        10
+      ],
+      [
+        6,
+        7,
+        11
+      ],
+      [
+        6,
+        8,
+        10
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 236,
+    "multiplications": 200,
+    "seconds": 0.011967883000124857
+  },
+  {
+    "family": "linear hypergraph",
+    "universe": 9,
+    "triples": [
+      [
+        0,
+        3,
+        6
+      ],
+      [
+        0,
+        4,
+        7
+      ],
+      [
+        1,
+        2,
+        5
+      ],
+      [
+        1,
+        4,
+        8
+      ],
+      [
+        1,
+        6,
+        7
+      ],
+      [
+        2,
+        3,
+        7
+      ],
+      [
+        2,
+        6,
+        8
+      ],
+      [
+        3,
+        5,
+        8
+      ],
+      [
+        4,
+        5,
+        6
+      ]
+    ],
+    "truth": "UNSAT",
+    "verdict": "UNSAT",
+    "queue_empty": false,
+    "rank": 121,
+    "multiplications": 87,
+    "seconds": 0.004076956999597314
+  },
+  {
+    "index": 59,
+    "universe": 12,
+    "triples": [
+      [
+        0,
+        1,
+        6
+      ],
+      [
+        0,
+        3,
+        9
+      ],
+      [
+        0,
+        4,
+        11
+      ],
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        4,
+        7
+      ],
+      [
+        1,
+        8,
+        11
+      ],
+      [
+        2,
+        4,
+        9
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        2,
+        6,
+        10
+      ],
+      [
+        3,
+        4,
+        10
+      ],
+      [
+        3,
+        7,
+        11
+      ],
+      [
+        4,
+        5,
+        6
+      ],
+      [
+        5,
+        8,
+        10
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "original_verdict": "UNDECIDED",
+    "ground_truth": "SAT",
+    "input_checksum": 701619050,
+    "independent_witness_check": true,
+    "verdict": "SAT",
+    "witness": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "reason": "verified complete witness",
+    "degree": 4,
+    "probes": 18,
+    "closure_calls": 19,
+    "multiplications": 9310,
+    "seconds": 0.04460876799976177,
+    "backtracks": 0,
+    "_phase2_merge_note": "Replaced from x3c_original_retest_results.json; original verdict was UNDECIDED."
+  }
+]

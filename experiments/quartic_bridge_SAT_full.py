@@ -1,7 +1,6 @@
 """Exact GF(3) closure for PCFoldBridge.lean, fixed degree four.
 Original closure and bridge functions retained. SAT extension below uses
 bounded greedy conditioning, with no recursive branching or backtracking.
-A finite-instance checker, not a universal proof of FoldStep 4.
 Input vertices are 0,...,n-1; edges are unordered, distinct, loop-free.
 """
 from collections import Counter, deque

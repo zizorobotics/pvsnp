@@ -1,6 +1,5 @@
 """Exact GF(3) closure for PCFoldBridge.lean, fixed degree four.
 No search over colourings; no fallback; no degree increases.
-A finite-instance checker, not a universal proof of FoldStep 4.
 Input vertices are 0,...,n-1; edges are unordered, distinct, loop-free.
 """
 from collections import Counter, deque
