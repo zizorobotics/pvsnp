@@ -1,0 +1,30 @@
+27 puzzles
+Inkala 2012 (world's hardest)                 givens 21 vars 120 truth SAT   -> SAT       CORRECT | probes 240 | 1740.3s
+AI Escargot                                   givens 23 vars 116 truth SAT   -> SAT       CORRECT | probes 232 |  302.6s
+Easter Monster                                givens 21 vars 120 truth SAT   -> SAT       CORRECT | probes 238 |  170.7s
+random minimal #1                             givens 24 vars 114 truth SAT   -> SAT       CORRECT | probes 228 |    9.9s
+random minimal #2                             givens 26 vars 110 truth SAT   -> SAT       CORRECT | probes 215 |   10.0s
+random minimal #3                             givens 23 vars 116 truth SAT   -> SAT       CORRECT | probes 231 |    7.7s
+random minimal #4                             givens 23 vars 116 truth SAT   -> SAT       CORRECT | probes 230 |   10.9s
+random minimal #5                             givens 22 vars 118 truth SAT   -> SAT       CORRECT | probes 240 |   14.0s
+random minimal #6                             givens 24 vars 114 truth SAT   -> SAT       CORRECT | probes 231 |    9.0s
+random minimal #7                             givens 23 vars 116 truth SAT   -> SAT       CORRECT | probes 231 |   14.4s
+random minimal #8                             givens 23 vars 116 truth SAT   -> SAT       CORRECT | probes 234 |    8.7s
+random minimal #9                             givens 25 vars 112 truth SAT   -> SAT       CORRECT | probes 227 |   31.5s
+random minimal #10                            givens 25 vars 112 truth SAT   -> SAT       CORRECT | probes 223 |   11.5s
+random minimal #11                            givens 26 vars 110 truth SAT   -> SAT       CORRECT | probes 222 |    7.3s
+random minimal #12                            givens 24 vars 114 truth SAT   -> SAT       CORRECT | probes 232 |    7.5s
+sparse 17 givens #1 (many solutions)          givens 17 vars 128 truth SAT   -> SAT       CORRECT | probes 259 | 3268.5s
+sparse 17 givens #2 (many solutions)          givens 17 vars 128 truth SAT   -> SAT       CORRECT | probes 247 |  174.8s
+sparse 17 givens #3 (many solutions)          givens 17 vars 128 truth SAT   -> SAT       CORRECT | probes 250 | 2620.9s
+sparse 17 givens #4 (many solutions)          givens 17 vars 128 truth SAT   -> SAT       CORRECT | probes 253 | 1607.7s
+UNSOLVABLE variant of random minimal #1       givens 24 vars 114 truth UNSAT -> UNSAT     CORRECT | probes   0 |    1.8s
+UNSOLVABLE variant of random minimal #2       givens 26 vars 110 truth UNSAT -> UNSAT     CORRECT | probes   0 |    3.0s
+UNSOLVABLE variant of random minimal #3       givens 23 vars 116 truth UNSAT -> UNSAT     CORRECT | probes   0 |    5.0s
+UNSOLVABLE variant of random minimal #4       givens 23 vars 116 truth UNSAT -> UNSAT     CORRECT | probes   0 |    2.8s
+UNSOLVABLE variant of random minimal #5       givens 22 vars 118 truth UNSAT -> UNSAT     CORRECT | probes   0 |    4.0s
+UNSOLVABLE variant of random minimal #6       givens 24 vars 114 truth UNSAT -> UNSAT     CORRECT | probes   0 |    1.5s
+UNSOLVABLE variant of Inkala 2012 (world's hardest) givens 21 vars 120 truth UNSAT -> UNSAT     CORRECT | probes   0 |  292.5s
+UNSOLVABLE variant of Easter Monster          givens 21 vars 120 truth UNSAT -> UNSAT     CORRECT | probes   0 |    8.2s
+
+SUMMARY: 27 puzzles | decided correctly 27 | WRONG 0 | undecided 0 | slowest 3268.5s
